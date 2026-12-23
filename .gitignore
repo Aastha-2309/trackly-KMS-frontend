@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+
+# Build folders
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+package-lock.
+*.json
+!vercel.json
+!package.json
+!tsconfig.json
+!tsconfig.node.json
+
+# Local environment overrides
+.env.local
